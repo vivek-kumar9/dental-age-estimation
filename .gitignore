@@ -1,0 +1,34 @@
+# Patient data. Never commit these.
+*.jpg
+*.jpeg
+*.png
+*.dcm
+XRayImages.zip
+dental_xray_dataset*.zip
+images/
+cache/
+
+# Figures that render radiographs
+**/crops_check.png
+**/*gradcam*.png
+**/*gradcam*.npz
+
+# Model weights
+*.pt
+*.pth
+final_model/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+
+!results/figures/E_figures.png
+!results/figures/E_w_figures.png

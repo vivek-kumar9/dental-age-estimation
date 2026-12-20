@@ -1,0 +1,37 @@
+image,sex,age_text,CA,DA1,batch
+IMG001.jpg,F,"15y, 1m",15.083333,15.79,old
+IMG002.jpg,F,"11y, 4m",11.333333,13.84,old
+IMG003.jpg,F,"14y, 9m",14.75,13.84,old
+IMG004.jpg,F,"13y, 3m",13.25,13.3,old
+IMG005.jpg,M,13y (record),13.0,12.5,old
+IMG006.jpg,F,"13y, 6m",13.5,12.02,old
+IMG007.jpg,F,"15y, 4m",15.333333,15.2,old
+IMG008.jpg,M,"14y, 1m",14.083333,14.8,old
+IMG009.jpg,F,"14y, 4m",14.333333,14.9,old
+IMG010.jpg,M,"6y, 10m",6.833333,5.5,old
+IMG011.jpg,M,"7y,1m",7.083333,6.9,old
+IMG012.jpg,M,"8y, 8 days",8.021903,8.3,old
+IMG013.jpg,M,"16y, 4m",16.333333,16.0,old
+IMG014.jpg,M,"12y,7m",12.583333,13.5,old
+IMG015.jpg,F,"10y,4m",10.333333,8.1,old
+IMG016.jpg,M,"9y,20 days",9.054757,8.9,old
+IMG017.jpg,M,"10y,9m",10.75,8.6,old
+IMG018.jpg,M,"14y,5m",14.416667,14.0,old
+IMG019.jpg,F,"14y,4m",14.333333,16.0,old
+IMG020.jpg,F,"8y,3m",8.25,8.0,old
+IMG021.jpg,F,"8y,2m",8.166667,9.1,old
+IMG022.jpg,M,"8y,7m",8.583333,8.2,old
+IMG023.jpg,M,"6y,3m",6.25,7.6,old
+IMG024.jpg,F,"12y,8m",12.666667,10.5,old
+IMG025.jpg,F,"12y,3m",12.25,14.8,old
+IMG026.jpg,M,"11y,2m",11.166667,12.5,old
+IMG027.jpg,F,"7y,2m",7.166667,,new
+IMG028.jpg,F,"10y,7m",10.583333,,new
+IMG029.jpeg,F,"9y,7m",9.583333,,new
+IMG031.jpg,M,"7y,1m",7.083333,,new
+IMG032.jpg,M,"6y,6m",6.5,,new
+IMG033.jpg,F,"9y,9m",9.75,,new
+IMG034.png,F,"7y,9m",7.75,,new
+IMG035.png,M,"6y,1m",6.083333,,new
+IMG036.jpg,M,"6y,8m",6.666667,,new
+IMG037.jpeg,M,"14y,10m",14.833333,,new
