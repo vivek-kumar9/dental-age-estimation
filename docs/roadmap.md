@@ -16,7 +16,7 @@ Order matters. Each module below only depends on ones above it.
 - [x] **3. `labels.py`.** `parse_age` and label loading, from cell 5. The two assertions in that cell become real checks that raise with a useful message.
 - [x] **4. `preprocess.py`.** `open_photo`, `shrink`, `clahe_gray`, `clahe_rgb`, `clean_crop`, `jaw_halves`, from cell 8. Build the four image variants through a function instead of a module-level loop.
 - [x] **5. `metrics.py`.** `lin_ccc`, `agreement_metrics`, `boot_ci`, `paired_test_from_d`, `paired_from_seeds`, `power_t`, `n_required`, `interval_coverage`, `pred_sd`, from cell 11.
-- [ ] **6. `baselines.py`.** The leave-one-out mean baselines and `loo_chart_baselines`, from cells 11 and 13.
+- [x] **6. `baselines.py`.** The leave-one-out mean baselines and `loo_chart_baselines`, from cells 11 and 13.
 - [ ] **7. `splits.py`.** `make_strata`, fold generation, `fold_idx`, from cell 15. Splits must stay reproducible from a seed alone.
 - [ ] **8. `datasets.py`.** `soft_labels`, `build_tf` and the three augmentation profiles, `WholeDS`, `HalvesDS`, from cells 17.
 - [ ] **9. `model.py`.** `AgeNet`, `LDLLoss`, `EMA`, `age_weighter`, `cosine_warmup`, from cell 17.
