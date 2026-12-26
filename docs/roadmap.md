@@ -19,7 +19,7 @@ Order matters. Each module below only depends on ones above it.
 - [x] **6. `baselines.py`.** The leave-one-out mean baselines and `loo_chart_baselines`, from cells 11 and 13.
 - [x] **7. `splits.py`.** `make_strata`, fold generation, `fold_idx`, from cell 15. Splits must stay reproducible from a seed alone.
 - [x] **8. `datasets.py`.** `soft_labels`, `build_tf` and the three augmentation profiles, `WholeDS`, `HalvesDS`, from cells 17.
-- [ ] **9. `model.py`.** `AgeNet`, `LDLLoss`, `EMA`, `age_weighter`, `cosine_warmup`, from cell 17.
+- [x] **9. `model.py`.** `AgeNet`, `LDLLoss`, `EMA`, `age_weighter`, `cosine_warmup`, from cell 17.
 - [ ] **10. `train.py`.** `fit` and `train_fold`, from cell 17. The longest one. Keep the EMA-at-last-epoch rule and do not add any validation-based selection.
 - [ ] **11. `rungs.py` and `configs/`.** Rung definitions from cell 19, moved to YAML so a new experiment is a config file rather than a dict literal.
 - [ ] **12. `runners.py`.** `run_finetune`, `run_ridge`, `load_rung`, `finish`, from cell 21, including the resume-from-saved-seed behaviour.
