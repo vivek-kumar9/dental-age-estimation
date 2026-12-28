@@ -1,0 +1,10 @@
+extends: [base]
+desc: "Model_1_new as is: raw photos, 228x576, CLAHE, 1-y bins, sigma 0.5, batch 16"
+input: raw
+size: [228, 576]
+aug: m1
+bins:
+  auto: {step: 1.0, sigma: 0.5}
+sigma: 0.5
+batch: 16
+drop_last: true

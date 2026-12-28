@@ -1,0 +1,4 @@
+extends: [base, v3]
+desc: "E with rare ages weighted up in the loss (inverse age density, clipped 0.5-3)"
+pretrain: zenodo
+age_weight: true

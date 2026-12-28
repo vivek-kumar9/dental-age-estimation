@@ -1,0 +1,31 @@
+# The two dicts section 10 of the notebook built every rung from: BASE, the settings every
+# fine-tuning rung shares, and V3, the training recipe A2 and everything after it uses.
+# A rung file lists the presets it starts from in `extends` and then overrides what it changes.
+
+base:
+  backbone: cnn  # cnn and vit stand for the two timm models config.runtime_choices picks
+  pretrained: auto  # auto = whatever config.runtime_choices says, which is false in smoke mode
+  epochs: 40
+  freeze: 3
+  warmup: 2
+  lr: 1.0e-4
+  head_mult: 10.0
+  wd: 0.05
+  mixup: 0.2
+  lam: 0.3
+  tta: true
+  halves: false
+  cam: true
+  kind: finetune
+  seeds: null  # null = every seed of the run
+
+v3:
+  input: clean_clahe
+  size: [256, 576]
+  aug: v3
+  # wide enough for the Zenodo ages (9-19) too, so A2 and E share bins
+  bins:
+    range: {lo: 4.0, hi: 22.0, step: 0.25}
+  sigma: 1.0
+  batch: 8
+  drop_last: false

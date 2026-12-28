@@ -1,0 +1,5 @@
+kind: ridge
+desc: frozen ConvNeXt-T features + sex, ridge, nested CV
+backbone: cnn
+input: clean_clahe
+size: [256, 576]

@@ -1,0 +1,5 @@
+extends: [base, v3]
+desc: "control: A2 with ages shuffled between images (expect about the mean baseline)"
+shuffle: true
+cam: false
+seeds: first

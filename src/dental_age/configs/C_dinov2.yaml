@@ -1,0 +1,5 @@
+kind: ridge
+desc: frozen DINOv2 ViT-B/14 features + sex, ridge, nested CV
+backbone: vit
+input: clean_clahe
+size: [252, 560]

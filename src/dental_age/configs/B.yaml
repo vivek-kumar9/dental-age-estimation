@@ -1,0 +1,10 @@
+extends: [base]
+desc: "original mid-term Model 1 settings on clean crops (320x320, no CLAHE, sigma 1.5)"
+input: clean_gray
+size: [320, 320]
+aug: m1
+bins:
+  auto: {step: 1.0, sigma: 1.5}
+sigma: 1.5
+batch: 16
+drop_last: true

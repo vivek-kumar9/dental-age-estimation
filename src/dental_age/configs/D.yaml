@@ -1,0 +1,8 @@
+extends: [base, v3]
+desc: both lower-jaw halves (one mirrored), shared backbone, A2 training
+input: halves
+size: [224, 448]
+aug: halves
+halves: true
+tta: false
+cam: false

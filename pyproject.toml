@@ -21,6 +21,7 @@ dependencies = [
     "opencv-python>=4.8",
     "pillow>=10.0",
     "matplotlib>=3.7",
+    "pyyaml>=6.0",
 ]
 
 [project.optional-dependencies]
@@ -28,6 +29,9 @@ dev = ["pytest>=7.4"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.setuptools.package-data]
+dental_age = ["configs/*.yaml"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

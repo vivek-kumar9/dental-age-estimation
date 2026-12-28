@@ -1,0 +1,10 @@
+extends: [base]
+desc: A0 settings on clean grayscale crops
+input: clean_clahe
+size: [228, 576]
+aug: m1
+bins:
+  auto: {step: 1.0, sigma: 0.5}
+sigma: 0.5
+batch: 16
+drop_last: true
