@@ -23,7 +23,7 @@ Order matters. Each module below only depends on ones above it.
 - [x] **10. `train.py`.** `fit` and `train_fold`, from cell 17. The longest one. Keep the EMA-at-last-epoch rule and do not add any validation-based selection.
 - [x] **11. `rungs.py` and `configs/`.** Rung definitions from cell 19, moved to YAML so a new experiment is a config file rather than a dict literal.
 - [x] **12. `runners.py`.** `run_finetune`, `run_ridge`, `load_rung`, `finish`, from cell 21, including the resume-from-saved-seed behaviour.
-- [ ] **13. `zenodo.py`.** The pre-training stage from cells 22 and 23, including the held-out sanity check.
+- [x] **13. `zenodo.py`.** The pre-training stage from cells 22 and 23, including the held-out sanity check.
 - [ ] **14. `report.py`.** The ladder table, `group_report`, `bland_altman` and the figure code, from cells 29 and 31.
 - [ ] **15. `predict.py` and `scripts/predict_one.py`.** `load_final` and `predict_new` from cell 27, as a command-line tool that takes one image, a sex and a crop box.
 - [ ] **16. Tests, part one.** Age parsing against the awkward strings in the labels, metric identities (CCC against a known case, bootstrap CI covering), and the permutation test on data with no real difference.
