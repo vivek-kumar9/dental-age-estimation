@@ -25,7 +25,7 @@ Order matters. Each module below only depends on ones above it.
 - [x] **12. `runners.py`.** `run_finetune`, `run_ridge`, `load_rung`, `finish`, from cell 21, including the resume-from-saved-seed behaviour.
 - [x] **13. `zenodo.py`.** The pre-training stage from cells 22 and 23, including the held-out sanity check.
 - [x] **14. `report.py`.** The ladder table, `group_report`, `bland_altman` and the figure code, from cells 29 and 31.
-- [ ] **15. `predict.py` and `scripts/predict_one.py`.** `load_final` and `predict_new` from cell 27, as a command-line tool that takes one image, a sex and a crop box.
+- [x] **15. `predict.py` and `scripts/predict_one.py`.** `load_final` and `predict_new` from cell 27, as a command-line tool that takes one image, a sex and a crop box.
 - [ ] **16. Tests, part one.** Age parsing against the awkward strings in the labels, metric identities (CCC against a known case, bootstrap CI covering), and the permutation test on data with no real difference.
 - [ ] **17. Tests, part two.** Folds are reproducible and every image appears exactly once per seed, soft labels sum to one, crop geometry stays inside the image, and a two-epoch smoke run on synthetic images completes.
 - [ ] **18. `docs/methods.md` and a final README pass.** Write up the method properly, with the ladder and the power calculation, and point the README at it.
