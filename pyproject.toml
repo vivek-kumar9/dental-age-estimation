@@ -35,3 +35,4 @@ dental_age = ["configs/*.yaml"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = ["src"]
